@@ -1,4 +1,3 @@
-## ⚡️ Setup
 
 First of all, [download](https://nodejs.org/en/) and install **Node.JS**. Version `14` or higher is required.
 
