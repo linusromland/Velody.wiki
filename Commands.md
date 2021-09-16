@@ -1,0 +1,3 @@
+## `/play <song>`
+
+coming soon!
